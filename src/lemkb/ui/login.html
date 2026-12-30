@@ -6,7 +6,7 @@
   <title>Sign in · Lemnisca Media KB</title>
   <link rel="stylesheet" href="/static/style.css">
 </head>
-<body>
+<body class="signin-page">
   <header>
     <div class="bar">
       <div class="brand">Lemnisca <span>Media Knowledge Base</span></div>
@@ -14,9 +14,15 @@
   </header>
   <main class="signin">
     <section class="card signin-card" aria-labelledby="signin-title">
-      <span class="badge b-info">Admin portal</span>
+      <div class="signin-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="5" y="10" width="14" height="11" rx="2"/>
+          <path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/>
+        </svg>
+      </div>
+      <p class="signin-label">Admin portal</p>
       <h1 id="signin-title">Sign in</h1>
-      <p class="sub">Use your portal credentials to manage access to the knowledge base.</p>
+      <p class="sub">Manage who can connect to the Media Knowledge Base.</p>
       <!-- sign-in error -->
       <form action="/login" method="post" class="signin-form">
         <label>Username

@@ -28,14 +28,23 @@ h1 { font-size: 22px; margin: 0 0 4px; } h2 { font-size: 16px; margin: 0 0 12px;
 .grid { display: grid; gap: 16px; }
 .cards { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); margin-bottom: 16px; }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); }
+.signin-page { background: radial-gradient(ellipse at 50% 15%, var(--accent-soft), transparent 65%), var(--bg); }
 .signin { display: grid; place-items: center; min-height: calc(100svh - 56px); padding: 32px 16px; }
-.signin-card { width: min(100%, 430px); padding: clamp(20px, 5vw, 32px); }
-.signin-card h1 { font-size: 28px; margin-top: 12px; }
+.signin-card { width: min(100%, 440px); padding: clamp(22px, 6vw, 36px); border-radius: 16px;
+  box-shadow: var(--shadow), 0 16px 40px rgba(16,24,40,.08); }
+.signin-mark { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 12px;
+  background: var(--accent-soft); color: var(--accent); }
+.signin-label { margin: 18px 0 4px; color: var(--muted); font-size: 11px; font-weight: 650; letter-spacing: .12em; text-transform: uppercase; }
+.signin-card h1 { font-size: 30px; line-height: 1.2; letter-spacing: -.025em; }
+.signin-card .sub { margin: 8px 0 24px; }
 .signin-form { display: grid; gap: 16px; }
 .signin-form label { display: grid; gap: 6px; font-weight: 600; }
-.signin-form input, .signin-form button { min-height: 42px; min-width: 0; }
+.signin-form input, .signin-form button { min-height: 44px; width: 100%; min-width: 0; }
+.signin-form input { padding-inline: 12px; }
+.signin-form button.primary { margin-top: 4px; background: #245bcb; border-color: #245bcb; }
+.signin-form button.primary:hover { background: #1c49a9; border-color: #1c49a9; }
 .signin-form input:focus-visible, .signin-form button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.signin-note { margin: 20px 0 0; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+.signin-note { margin: 24px 0 0; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
 .signin-error { padding: 10px 12px; border-radius: 8px; color: var(--bad); background: var(--bad-soft); }
 .portal-signout { flex: none; }
 .stat .n { font-size: 26px; font-weight: 650; } .stat .l { color: var(--muted); font-size: 13px; }
