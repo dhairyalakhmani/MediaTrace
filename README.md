@@ -42,7 +42,7 @@ MediaAssist table ──► S3: mediaassist/raw/...   (untouched original file =
 
 **Before starting the portal**, set `LEMKB_PORTAL_USER` and `LEMKB_PORTAL_PASSWORD` in your existing `.env` (or in the server's environment). Use a unique, randomly generated password of at least 16 characters. Keep `.env` private. The portal and its API refuse requests until sign-in is configured.
 
-**Double-click `start.bat`.** It starts the database, file storage and PDF parser (Docker Desktop must be running), then opens the app at http://127.0.0.1:8000. Enter the portal credentials in the browser prompt. Open **Access** to manage MCP users. Restart the portal after changing credentials.
+**Double-click `start.bat`.** It starts the database, file storage and PDF parser (Docker Desktop must be running), then opens the app at http://127.0.0.1:8000. Enter the portal credentials on the sign-in page. Open **Access** to manage MCP users and use **Sign out** when finished. Portal sessions expire after eight hours or when the web server restarts. Restart the portal after changing credentials.
 
 The portal is local by default. For a remote co-admin, use a private HTTPS reverse proxy or an identity-aware tunnel restricted to that person. Keep the backend bound to loopback, preserve the public `Host` and forward the HTTPS scheme only from your trusted proxy. Never expose port 8000 directly. The shared login grants full portal access, not just the Access tab; share it via a password manager. Portal credentials and hosted MCP tokens are separate.
 

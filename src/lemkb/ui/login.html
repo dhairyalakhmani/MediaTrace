@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · Lemnisca Media KB</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <div class="brand">Lemnisca <span>Media Knowledge Base</span></div>
+    </div>
+  </header>
+  <main class="signin">
+    <section class="card signin-card" aria-labelledby="signin-title">
+      <span class="badge b-info">Admin portal</span>
+      <h1 id="signin-title">Sign in</h1>
+      <p class="sub">Use your portal credentials to manage access to the knowledge base.</p>
+      <!-- sign-in error -->
+      <form action="/login" method="post" class="signin-form">
+        <label>Username
+          <input name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+        </label>
+        <label>Password
+          <input type="password" name="password" autocomplete="current-password" required>
+        </label>
+        <button class="primary" type="submit">Sign in</button>
+      </form>
+      <p class="signin-note">MCP access tokens are not used to sign in here.</p>
+    </section>
+  </main>
+</body>
+</html>
