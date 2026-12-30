@@ -17,12 +17,14 @@ from fastapi.staticfiles import StaticFiles
 
 from . import backup, citations, db, fetcher, harvest, inbox, jobs, mediaassist, parse, service, storage
 from .config import settings
+from .portal_auth import PortalAuth
 
 UI_DIR = Path(__file__).parent / "ui"
 MAX_UPLOAD = 150 * 1024 * 1024
 
 app = FastAPI(title="Lemnisca Media Knowledge Base", version="0.2.0",
               description="MediaAssist facts, verified citations and paper text, with provenance on every answer.")
+app.add_middleware(PortalAuth)
 api = APIRouter(prefix="/api")
 
 
